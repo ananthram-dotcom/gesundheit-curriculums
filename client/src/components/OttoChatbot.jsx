@@ -49,7 +49,9 @@ export default function OttoChatbot() {
     setIsLoading(true);
 
     try {
-      const response = await fetch('/api/chat', {
+      const apiBase = (import.meta.env.VITE_API_BASE_URL || '/api').replace(/\/$/, '');
+      const url = apiBase.endsWith('/chat') ? apiBase : `${apiBase}/chat`;
+      const response = await fetch(url, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

@@ -12,7 +12,9 @@ export default function ShopPage({ onOpenSampleModal, onSelectProductToBuy }) {
 
   useEffect(() => {
     // Fetch products from Express REST API
-    fetch('/api/products')
+    const apiBase = (import.meta.env.VITE_API_BASE_URL || '/api').replace(/\/$/, '');
+    const url = apiBase.endsWith('/products') ? apiBase : `${apiBase}/products`;
+    fetch(url)
       .then((res) => res.json())
       .then((data) => {
         if (Array.isArray(data) && data.length > 0) {
