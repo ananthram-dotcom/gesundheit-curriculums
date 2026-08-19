@@ -1,0 +1,21 @@
+# Node & Package Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment Variables & Keys
+.env
+server/.env
+
+# Build & Output Artifacts
+client/dist/
+dist/
+
+# System & OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*

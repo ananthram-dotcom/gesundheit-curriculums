@@ -1,0 +1,28 @@
+{
+  "name": "gesundheit-app",
+  "version": "1.0.0",
+  "description": "Gesundheit - High School Photography Curriculums Platform (Full Stack MERN / Vite React + Express Node.js REST API)",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "build:client": "cd client && npm run build",
+    "start": "cd server && npm start"
+  },
+  "keywords": [
+    "photography",
+    "curriculum",
+    "high-school",
+    "darkroom",
+    "35mm",
+    "education",
+    "express",
+    "react",
+    "vite",
+    "tailwind",
+    "framer-motion",
+    "gemini-ai"
+  ],
+  "author": "Gesundheit Curriculum Team",
+  "license": "MIT"
+}

@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #ffffff;
+    color: #18181b;
+  }
+  h1, h2, h3, .font-serif {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+/* Custom Film Strip Border Pattern */
+.film-sprocket-border {
+  background-image: radial-gradient(circle, #FAF7F2 35%, transparent 40%);
+  background-size: 16px 16px;
+  background-repeat: repeat-x;
+}
+
+/* Film Grain Texture Overlay */
+.bg-film-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.035'/%3E%3C/svg%3E");
+}
+
+/* Retro Camera Viewfinder Frame Corner Brackets */
+.viewfinder-bracket-tl {
+  border-top: 2px solid #9E6B41;
+  border-left: 2px solid #9E6B41;
+}
+.viewfinder-bracket-tr {
+  border-top: 2px solid #9E6B41;
+  border-right: 2px solid #9E6B41;
+}
+.viewfinder-bracket-bl {
+  border-bottom: 2px solid #9E6B41;
+  border-left: 2px solid #9E6B41;
+}
+.viewfinder-bracket-br {
+  border-bottom: 2px solid #9E6B41;
+  border-right: 2px solid #9E6B41;
+}
+
+/* Vintage Rubber Stamp Effect */
+.vintage-stamp {
+  font-family: 'Courier Prime', monospace;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  border: 2px dashed #C94A29;
+  color: #C94A29;
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.25rem;
+  transform: rotate(-3deg);
+  display: inline-block;
+}
+
+/* Smooth Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #9E6B41;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #78350F;
+}

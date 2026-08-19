@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Soft Background Fill matching Vintage Card (#FAF7F2) -->
+  <rect width="120" height="120" rx="20" fill="#FAF7F2"/>
+  
+  <!-- Camera Outer Body - Charcoal (#18181B) -->
+  <rect x="18" y="42" width="84" height="54" rx="8" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  
+  <!-- Top Metal Plate Accent -->
+  <path d="M26 42V32C26 30.3431 27.3431 29 29 29H91C92.6569 29 94 30.3431 94 32V42H26Z" fill="#E4DDD3" stroke="#18181B" stroke-width="2"/>
+  
+  <!-- Shutter Button & Dial -->
+  <rect x="32" y="22" width="12" height="7" rx="2" fill="#9E6B41" stroke="#18181B" stroke-width="1.5"/>
+  <rect x="76" y="24" width="10" height="5" rx="1" fill="#C94A29" stroke="#18181B" stroke-width="1.5"/>
+
+  <!-- Retro Viewfinder Window -->
+  <rect x="74" y="34" width="14" height="6" rx="2" fill="#2D2623" stroke="#18181B" stroke-width="1"/>
+  <rect x="76" y="35.5" width="4" height="3" rx="1" fill="#6EE7B7"/>
+
+  <!-- Red Aperture Outer Rim -->
+  <circle cx="60" cy="69" r="23" fill="#C94A29" stroke="#18181B" stroke-width="2.5"/>
+  
+  <!-- Aperture Blades Blades Lines -->
+  <path d="M60 46L68 64" stroke="#FAF7F2" stroke-width="2" stroke-linecap="round"/>
+  <path d="M83 69L65 77" stroke="#FAF7F2" stroke-width="2" stroke-linecap="round"/>
+  <path d="M60 92L52 74" stroke="#FAF7F2" stroke-width="2" stroke-linecap="round"/>
+  <path d="M37 69L55 61" stroke="#FAF7F2" stroke-width="2" stroke-linecap="round"/>
+  <path d="M76 53L62 75" stroke="#FAF7F2" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M44 85L58 63" stroke="#FAF7F2" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Center Lens Glass -->
+  <circle cx="60" cy="69" r="10" fill="#18181B" stroke="#FAF7F2" stroke-width="2"/>
+  <circle cx="60" cy="69" r="5" fill="#000000"/>
+  
+  <!-- Lens Glass Light Reflection Highlight -->
+  <circle cx="58" cy="67" r="2.5" fill="#FFFFFF" opacity="0.85"/>
+</svg>
